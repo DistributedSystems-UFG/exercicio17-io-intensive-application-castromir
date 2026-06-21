@@ -1,0 +1,12 @@
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\benchmark\BenchmarkVazao.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\benchmark\ComparadorVazao.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\client\ClienteDadosClinicos.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\data\RepositorioDadosClinicos.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\Main.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\model\RegistroClinico.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\server\ManipuladorRequisicao.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\server\ServicoMultiThreadPorRequisicao.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\server\ServicoPoolThreads.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\server\ServicoSingleThread.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\service\ServicoDadosClinicos.java
+C:\Users\caiom\projects\exercicio17-io-intensive-application-castromir\src\main\java\br\ufmg\clinical\service\ServicoDadosClinicosImpl.java
